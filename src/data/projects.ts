@@ -22,16 +22,16 @@ export const projects: Project[] = [
     description:
       "A simple full-stack app idea for tracking personal tasks with clean filtering and status views.",
     tech: ["MERN", "REST API", "MongoDB"],
-    github: "#",
-    status: "Planned",
+    github: "https://github.com/Amiljason/Vite-Notes-Website",
+    status: "Live",
   },
   {
-    title: "Learning Dashboard",
+    title: "DealDex",
     description:
       "A dashboard concept for monitoring study progress, streaks, and problem-solving consistency.",
     tech: ["React", "Charts", "Tailwind CSS"],
-    github: "#",
-    status: "Planned",
+    github: "https://github.com/Amiljason/DealDex",
+    status: "Live",
   },
   {
     title: "Search Rescue Drone",
